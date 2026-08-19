@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://alti.2000m.net">官方网站</a> | 
-  <a href="https://github.com/2000m-net/Alti-studio">GitHub 仓库</a> | 
+  <a href="https://github.com/b7ur/Alti-studio">GitHub 仓库</a> | 
   <a href="https://docs.cherry-ai.com">基础框架文档</a>
 </p>
 
@@ -49,7 +49,7 @@
 
 ### 1. 安装依赖
 ```bash
-git clone https://github.com/2000m-net/Alti-studio.git
+git clone https://github.com/b7ur/Alti-studio.git
 cd Alti-studio
 pnpm install
 ```

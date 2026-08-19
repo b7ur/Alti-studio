@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://alti.2000m.net">Official Website</a> | 
-  <a href="https://github.com/2000m-net/Alti-studio">GitHub Repository</a> | 
+  <a href="https://github.com/b7ur/Alti-studio">GitHub Repository</a> | 
   <a href="./README_ZH.md">简体中文文档</a>
 </p>
 
@@ -77,7 +77,7 @@ Forked and tailored from the powerful [Cherry Studio](https://github.com/CherryH
 
 ### 1. Installation
 ```bash
-git clone https://github.com/2000m-net/Alti-studio.git
+git clone https://github.com/b7ur/Alti-studio.git
 cd Alti-studio
 pnpm install
 ```
